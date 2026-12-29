@@ -1,8 +1,12 @@
 # ctrl
 
-Otimizador de Windows do canal **mojinho**: 242 ajustes com backup, verificação automática e modo ao vivo nos jogos.
+**🌎 Now in English.** Free Windows optimizer for gamers: every tweak has a backup and can be undone. **Download: https://www.mojinho.com.br/en/store/ctrl**
 
-**Página e download:** https://www.mojinho.com.br/loja/ctrl
+---
+
+Otimizador de Windows do canal **mojinho**: 233 ajustes com backup, verificação automática e modo ao vivo nos jogos.
+
+**Página e download:** https://www.mojinho.com.br/loja/ctrl · Em português e inglês desde a 2.2.0.
 
 Este repositório guarda só os instaladores, em [Releases](https://github.com/rodolfoxm/ctrl/releases). Daqui o site e o aviso de atualização do próprio ctrl buscam a versão nova.
 
